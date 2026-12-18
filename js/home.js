@@ -22,12 +22,15 @@
   let orangeIndex = 0;
   let sliderTimer;
 
-  $('#greeting').textContent = 'Good evening';
+  const hour = new Date().getHours();
+  $('#greeting').textContent = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
 
   finishes.forEach(button => button.addEventListener('click', () => {
     finishes.forEach(dot => { dot.classList.toggle('is-selected', dot === button); dot.setAttribute('aria-pressed', String(dot === button)); });
     $('[data-finish-label]').textContent = button.dataset.finish;
-    $('[data-finish-image]').style.filter = button.dataset.filter;
+    const finishImage = $('[data-finish-image]');
+    finishImage.src = button.dataset.image || 'assets/hero-still-life.png';
+    finishImage.alt = `Illustrated handmade ceramic vases in ${button.dataset.finish} finish, dried botanicals and oranges`;
   }));
 
   const counters = $$('[data-count-to]');
