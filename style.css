@@ -680,6 +680,9 @@ textarea.field-control { min-height: 90px; resize: vertical; }
   .booking-section { grid-template-columns: 1fr; }
   .booking-form-panel, .saved-bookings-panel { padding: 24px; }
   .faq-section { grid-template-columns: 1fr; gap: 20px; padding: 38px 0; }
+  .wishlist-button { position: absolute; top: 10px; right: 10px; z-index: 2; }
+  .hours-heading { display: block; }
+  .hours-heading .status-pill { display: inline-flex; margin-top: 8px; white-space: normal; line-height: 1.4; }
 }
 @media (max-width: 390px) {
   .site-header { min-height: 82px; gap: 6px; }
