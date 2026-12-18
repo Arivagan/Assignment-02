@@ -178,6 +178,12 @@
     if (question) {
       const answer=question.closest('.faq-row').querySelector('.faq-answer');
       const expanded=question.getAttribute('aria-expanded')==='true';
+      if (!expanded) $$('.faq-question').forEach(other=>{
+        if (other===question) return;
+        other.setAttribute('aria-expanded','false');
+        other.closest('.faq-row').querySelector('.faq-answer').hidden=true;
+        other.querySelector('.faq-icon').textContent='+';
+      });
       question.setAttribute('aria-expanded',String(!expanded)); answer.hidden=expanded;
       question.querySelector('.faq-icon').textContent=expanded?'+':'×';
       updateFaqToggleLabel();
