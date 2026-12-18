@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Citra & Co. handmade ceramics, tableware, candles and botanicals.">
+  <title>The Shop | Citra &amp; Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-citrus: #ff9a4a;
+      --color-citrus-dark: #f36f23;
+      --color-mist: #edf1f3;
+      --color-sand: #f3f0e9;
+      --color-ink: #393631;
+      --color-muted: #77736c;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "DM Sans", Arial, sans-serif;
+      --shadow-soft: 0 12px 35px rgba(80, 75, 65, .08);
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/shared.js" defer></script><script src="js/shop.js" defer></script>
+</head>
+<body class="text-ink font-sans">
+  <header class="site-header page-shell" data-site-header>
+    <a class="brand" href="index.html" aria-label="Citra and Co. home"><span class="brand-mark"><span>C<span class="ampersand">&amp;</span></span></span><span class="brand-name">CITRA<br><b><span class="ampersand">&amp;</span> CO.</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation" data-main-nav><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="index.html#collections">Collections</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a><a href="studio.html">Studio</a></nav>
+    <div class="header-actions"><a class="sign-in" href="studio.html#booking">Book a visit</a><button class="bag-button" type="button" data-bag-open>Bag <span data-bag-count>(0)</span></button><button class="mobile-menu-button" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>☰</button></div>
+  </header>
+  <main class="page-shell mx-auto">
+    <section class="shop-hero shop-hero-inner"><div><p class="breadcrumb"><a href="index.html">Home</a> / <span>Shop</span></p><h1 class="display-title">The shop<br><span>made by hand</span></h1><p>Vases, tableware, candles and dried botanicals — every piece is made in small batches in our Kandy studio.</p><p class="shipping-pill">● Free shipping over $80</p></div><div class="shop-still-life" aria-hidden="true"><img src="assets/hero-still-life.png" alt=""></div></section>
+    <section class="shop-toolbar" aria-label="Product filters">
+      <div class="category-filters" data-category-filters></div>
+      <div class="shop-controls"><label class="search-field"><span class="visually-hidden">Search products</span><input type="search" placeholder="Search vases, candles…" data-product-search></label><label class="sort-field"><span>Sort</span><select data-sort><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Rating</option><option value="name">Name</option></select></label></div>
+      <div class="filter-lower"><label class="price-filter"><span>Max price</span><input type="range" min="10" max="100" value="100" step="1" data-max-price><output data-price-output>$100</output></label><div class="filter-meta"><label><input type="checkbox" data-wishlist-only> Wishlist only <span data-wishlist-count>(0)</span></label><span data-result-count>12 of 12 pieces</span></div></div>
+    </section>
+    <section class="shop-products" aria-label="Products"><div class="product-grid" data-product-grid></div><div class="empty-state" data-empty-state hidden><p class="eyebrow">No pieces found</p><h2>Nothing matches those filters.</h2><p>Try a different search or clear the filters.</p><button class="orange-button" type="button" data-clear-filters>Clear filters</button></div></section>
+    <section class="studio-seconds page-shell" aria-label="Studio seconds">
+      <div class="seconds-copy"><p class="eyebrow">Studio seconds</p><h2>Little flaws, lower prices</h2><p>Pieces with tiny glaze marks are sold at the studio for up to 40% off. Book a visit to browse them in person.</p><a class="light-button" href="studio.html#booking">Book a visit</a></div>
+      <div class="seconds-art"><img src="assets/fresh-pick-orange.png" alt="Illustrated Valencia orange"></div>
+    </section>
+  </main>
+  <footer class="site-footer page-shell"><p>© <span data-current-year>2026</span> Citra &amp; Co. — handmade with warmth.</p><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="studio.html">Studio</a><a href="#">Instagram</a><a href="#">Privacy</a></nav></footer>
+  <div class="quick-modal" data-quick-modal hidden><button class="modal-backdrop" type="button" aria-label="Close product details" data-modal-close></button><section class="quick-panel" role="dialog" aria-modal="true" aria-labelledby="quick-title"><button class="modal-close" type="button" aria-label="Close" data-modal-close>×</button><div class="quick-image"><img data-quick-image src="assets/amber-bud-vase.png" alt=""></div><div class="quick-info"><p class="eyebrow"><span data-quick-category>Vases</span><span data-quick-rating>★ 4.9</span></p><h2 id="quick-title" class="product-title" data-quick-name>Amber bud vase</h2><p class="quick-price" data-quick-price>$48</p><p data-quick-description></p><div class="quick-specs"><div><span>Size</span><strong data-quick-size></strong></div><div><span>Material</span><strong data-quick-material></strong></div></div><div class="quick-buy"><div class="quantity-control"><button type="button" aria-label="Decrease quantity" data-quick-minus>−</button><output data-quick-quantity>1</output><button type="button" aria-label="Increase quantity" data-quick-plus>+</button></div><button class="orange-button" type="button" data-quick-add>Add to bag</button><button class="icon-button" type="button" aria-label="Add to wishlist" aria-pressed="false" data-quick-wishlist>♡</button></div></div></section></div>
+  <div class="bag-layer" data-bag-layer hidden><button class="bag-backdrop" type="button" aria-label="Close shopping bag" data-bag-close></button><aside class="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title"><div class="drawer-heading"><p class="eyebrow" id="bag-title">Your bag <span data-drawer-count>( 0 )</span></p><button type="button" class="modal-close" aria-label="Close bag" data-bag-close>×</button></div><p class="shipping-copy" data-shipping-copy>Add $80.00 for free shipping.</p><div class="bag-progress"><span data-shipping-progress></span></div><div class="bag-lines" data-bag-lines></div><div class="bag-summary"><div><span>Subtotal</span><strong data-bag-subtotal>$0.00</strong></div><button class="orange-button checkout-button" type="button" data-checkout>Checkout</button><button class="continue-shopping" type="button" data-bag-close>Continue shopping</button></div></aside></div>
+  <div class="toast-stack" data-toast-stack aria-live="polite"></div><button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>↑</button>
+</body>
+</html>
