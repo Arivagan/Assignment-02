@@ -321,7 +321,13 @@ body.has-overlay { overflow: hidden; }
 .page-kicker { color: #827a70; font-size: 9px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
 .display-title { font: 400 clamp(30px, 4vw, 48px)/1.15 "Playfair Display", Georgia, serif; letter-spacing: .035em; text-transform: uppercase; }
 .display-title span:not(.ampersand) { color: var(--citrus); }
-.display-title .ampersand { color: inherit; font-family: Georgia, serif; }
+.display-title .ampersand {
+  color: inherit;
+  font-family: "Times New Roman", Times, serif;
+  font-size: .88em;
+  letter-spacing: 0;
+  vertical-align: .04em;
+}
 .shop-hero, .studio-hero { background: linear-gradient(115deg,#f1ede8,#e9efeb); }
 .shop-toolbar { position: relative; z-index: 1; }
 .filter-chip { padding: 8px 12px; border: 1px solid #e9e5de; background: #fff; color: #77736c; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
